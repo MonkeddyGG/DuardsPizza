@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duard's Pizzas | Menú Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Encabezado y Hero Section -->
+    <header class="hero">
+        <div class="hero-container fade-in">
+            <!-- Espacio para el Logo a la izquierda -->
+            <div class="hero-logo">
+                <!-- SUSTITUYE "assets/tu-logo.png" POR LA RUTA DE TU IMAGEN -->
+                <img src="./assets/duardslogo.jpg" alt="Duard's Pizzas Logo" class="brand-logo">
+            </div>
+
+            <!-- Contenido a la derecha -->
+            <div class="hero-content">
+                <h1 class="logo-title">DUARD'S <span>PIZZAS</span></h1>
+                <p class="subtitle">Servicio a Domicilio Gratis <i class="fa-solid fa-motorcycle"></i></p>
+                <div class="schedule-badge">
+                    <i class="fa-regular fa-clock"></i> 12:00 PM a 10:00 PM
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filtros del Menú -->
+    <nav class="menu-filters fade-in">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="especiales">Pizzas Especiales</button>
+        <button class="filter-btn" data-filter="clasicas">Especialidades 2x1</button>
+        <button class="filter-btn" data-filter="promos">Promociones</button>
+        <button class="filter-btn" data-filter="extras">Extras</button>
+    </nav>
+
+    <!-- Contenedor del Menú -->
+    <main class="menu-container">
+        <!-- Tarjetas de ejemplo (puedes agregar las demás basándote en la imagen) -->
+        <article class="menu-card fade-in" data-category="especiales">
+            <div class="card-header">
+                <h2>PIZZA MEGA 4 EN 1</h2>
+                <span class="price">$369</span>
+            </div>
+            <div class="card-body">
+                <p>38x52 cm • 24 rebanadas</p>
+                <p class="ingredients">Orilla rellena de queso philadelphia cubierta de ajonjolí + 1 Refresco 1.75 Lts
+                    Gratis.</p>
+                <span class="tag">¡La más grande!</span>
+            </div>
+        </article>
+
+        <article class="menu-card fade-in" data-category="clasicas">
+            <div class="card-header">
+                <h2>ESPECIALIDADES 2x1</h2>
+                <span class="price">Desde $175</span>
+            </div>
+            <div class="card-body">
+                <ul class="size-prices">
+                    <li>2 Chicas <span>$175</span></li>
+                    <li>2 Medianas <span>$255</span></li>
+                    <li>2 Grandes <span>$335</span></li>
+                    <li>2 Familiares <span>$379</span></li>
+                </ul>
+                <p class="ingredients">Hawaiana, Pastor, Mexicana, Especial Duard's, Carnes Frías, Suprema, y más...</p>
+            </div>
+        </article>
+
+        <article class="menu-card fade-in" data-category="extras">
+            <div class="card-header">
+                <h2>SPAGUETTI GRATINADO</h2>
+                <span class="price">$105</span>
+            </div>
+            <div class="card-body">
+                <p>Para 2 personas</p>
+                <p class="ingredients">Delicioso spaguetti bañado en queso fundido.</p>
+            </div>
+        </article>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer fade-in">
+        <div class="contact-info">
+            <h3>Visítanos en nuestro servicio de mesa</h3>
+            <p>Av. Francisco Villa M.9 LT.16 entre Calle 2 y Calle 3 Col. Campestre Guadalupana</p>
+            <div class="phones">
+                <p><i class="fa-solid fa-phone"></i> (55) 5162 4211</p>
+                <p><i class="fa-solid fa-phone"></i> (55) 2484 8029</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (55) 5962 1407</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/525559621407?text=Hola,%20me%20gustaría%20hacer%20un%20pedido%20de%20Duard's%20Pizzas."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

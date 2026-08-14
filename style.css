@@ -1,0 +1,331 @@
+:root {
+    --bg-dark: #121212;
+    --bg-card: #1e1e1e;
+    --text-light: #f5f5f5;
+    --primary-yellow: #fbc02d;
+    --primary-red: #d32f2f;
+    --accent-red: #ff5252;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- Hero Section Refinada --- */
+.hero {
+    /* El "fixed" crea un efecto parallax al hacer scroll */
+    background: linear-gradient(rgba(18, 18, 18, 0.85), rgba(18, 18, 18, 0.95)), url('imagen.jpg') center/cover fixed;
+    padding: 5rem 2rem;
+    display: flex;
+    justify-content: center;
+    border-bottom: 4px solid var(--primary-yellow);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.hero-logo {
+    flex: 0 0 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.brand-logo {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 10px 20px rgba(0, 0, 0, 0.6));
+    transition: transform 0.4s ease;
+}
+
+.brand-logo:hover {
+    transform: scale(1.03) rotate(-2deg);
+}
+
+.hero-content {
+    flex: 1;
+    text-align: left;
+}
+
+.logo-title {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--text-light);
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.logo-title span {
+    color: var(--primary-yellow);
+    display: block;
+}
+
+.subtitle {
+    font-size: 1.4rem;
+    color: var(--primary-red);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.schedule-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--primary-yellow);
+    color: var(--bg-dark);
+    padding: 0.6rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    box-shadow: 0 5px 15px rgba(251, 192, 45, 0.3);
+}
+
+/* --- Filtros --- */
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 3rem 1rem 1rem;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 2px solid var(--primary-yellow);
+    color: var(--primary-yellow);
+    padding: 0.6rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary-yellow);
+    color: var(--bg-dark);
+    box-shadow: 0 0 15px rgba(251, 192, 45, 0.4);
+    transform: translateY(-2px);
+}
+
+/* --- Menú Grid --- */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    padding: 2rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjetas */
+.menu-card {
+    background-color: var(--bg-card);
+    border-radius: 16px;
+    padding: 1.8rem;
+    border-top: 5px solid var(--primary-red);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(211, 47, 47, 0.2);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 0.8rem;
+}
+
+.card-header h2 {
+    font-size: 1.3rem;
+    color: var(--primary-yellow);
+    flex: 1;
+    padding-right: 10px;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--text-light);
+    background-color: var(--primary-red);
+    padding: 0.3rem 0.8rem;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.ingredients {
+    font-size: 0.95rem;
+    color: #bbb;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.size-prices {
+    list-style: none;
+    margin: 1rem 0;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.size-prices li {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px dashed #444;
+    padding-bottom: 0.2rem;
+}
+
+.tag {
+    align-self: flex-start;
+    background-color: var(--primary-yellow);
+    color: var(--bg-dark);
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* --- Botón WhatsApp Flotante --- */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(10deg);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-top: 4rem;
+    border-top: 1px solid #222;
+}
+
+.phones {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-yellow);
+}
+
+/* --- Animaciones --- */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   MEDIA QUERIES (Responsive Design)
+   ========================================= */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 992px) {
+    .hero-container {
+        gap: 2rem;
+    }
+
+    .logo-title {
+        font-size: 3.5rem;
+    }
+}
+
+/* Celulares (Mobile) */
+@media (max-width: 768px) {
+    .hero {
+        padding: 4rem 1rem;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .logo-title {
+        font-size: 2.8rem;
+    }
+
+    .logo-title span {
+        display: inline;
+    }
+
+    .brand-logo {
+        max-width: 250px;
+    }
+
+    .schedule-badge {
+        font-size: 1rem;
+    }
+
+    .card-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .price {
+        align-self: flex-start;
+    }
+
+    .phones {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
